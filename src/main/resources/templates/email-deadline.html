@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <style>
+        .alert { color: #d32f2f; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h2>Urgent Deadline Alert</h2>
+    <p>The procedure <span class="alert" th:text="${title}">Procedure</span> is approaching its deadline.</p>
+    <p>Deadline: <span th:text="${deadline}">Date</span></p>
+    <p>Please ensure all required steps are completed immediately.</p>
+</body>
+</html>
